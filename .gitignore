@@ -1,0 +1,24 @@
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Generated at runtime by the app — don't commit these
+game_popularity_model.joblib
+game_popularity_sample.csv
+batch_predictions.csv
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS junk
+.DS_Store
+Thumbs.db
